@@ -1,4 +1,4 @@
-Electrical-Electronics Engineering student at Çukurova University. I build software for energy and IoT systems and I'm looking for a summer 2027 internship.
+Electrical-Electronics Engineering student at Çukurova University. I build software for energy and IoT systems 
 
 - [trafo](https://github.com/Black-159/trafo): scan the QR code on a transformer and see its SCADA status and safety history before starting work. All data is synthetic.
 - [SolarLab](https://github.com/Black-159/solar-panel-simulator): computes a solar panel's I-V and P-V curves from its datasheet.
